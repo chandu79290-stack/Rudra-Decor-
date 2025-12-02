@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rudra Decor & Interiors - Think Outside the Box, Decorate Outside the Norm</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font (Tailwind Default) -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7; /* Light gray background */
+        }
+        /* Custom scroll behavior for smooth navigation */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-lg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto p-4 flex justify-between items-center">
+            <!-- Logo/Brand Name -->
+            <a href="#home" class="text-3xl font-extrabold text-[#3b82f6] tracking-wide">
+                Rudra Decor
+            </a>
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex space-x-6">
+                <a href="#home" class="text-gray-600 hover:text-[#3b82f6] transition duration-300 font-medium">Home</a>
+                <a href="#services" class="text-gray-600 hover:text-[#3b82f6] transition duration-300 font-medium">Core Services</a>
+                <a href="#products" class="text-gray-600 hover:text-[#3b82f6] transition duration-300 font-medium">Products</a>
+                <a href="#gallery" class="text-gray-600 hover:text-[#3b82f6] transition duration-300 font-medium">Gallery</a>
+                <a href="#contact" class="text-gray-600 hover:text-[#3b82f6] transition duration-300 font-medium">Contact Us</a>
+            </nav>
+            <!-- Mobile Menu Placeholder -->
+            <button class="md:hidden text-gray-600 hover:text-[#3b82f6] text-2xl">
+                ☰
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-[#3b82f6] text-white py-20 md:py-32 overflow-hidden">
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <!-- Abstract Decoration Shape for background -->
+            <svg viewBox="0 0 1440 320" preserveAspectRatio="none" class="w-full h-full">
+                <path fill="currentColor" d="M0,160L48,176C96,192,192,224,288,208C384,192,480,128,576,90.7C672,53,768,43,864,64C960,85,1056,139,1152,149.3C1248,160,1344,128,1392,112L1440,96L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path>
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">
+                Rudra Decor & Interiors
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 font-light italic">
+                "Think Outside the Box, Decorate Outside the Norm"
+            </p>
+            <p class="max-w-4xl mx-auto mb-10 text-lg">
+                We don't just design interiors; we combine art and functionality to give your space a new dimension. From false ceilings to flooring—every solution is available under one roof.
+            </p>
+            <a href="#contact" class="inline-block bg-[#f59e0b] hover:bg-[#d97706] text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                Call for a Free Consultation
+            </a>
+        </div>
+    </section>
+
+    <!-- Detailed Services Section -->
+    <section id="services" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-extrabold text-center mb-4 text-[#1f2937]">Our Core Services</h2>
+            <p class="text-center text-gray-500 mb-12 max-w-2xl mx-auto">We provide all kinds of interior decoration and installation services.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1: Ceiling Solutions -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-xl transition duration-300 hover:shadow-2xl border-t-4 border-[#3b82f6]">
+                    <div class="text-[#3b82f6] text-4xl mb-4">✨</div>
+                    <h3 class="text-2xl font-semibold mb-3">Unique False Ceilings</h3>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2 pl-4">
+                        <li>**UBC** and **WPC** False Ceilings</li>
+                        <li>**PTC** Ceiling - Various Designs and Material Options</li>
+                        <li>Gypsum and POP-based Ceiling Works</li>
+                        <li>Designer Lighting and Customized Patterns</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2: Wall Decor & Paneling -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-xl transition duration-300 hover:shadow-2xl border-t-4 border-[#10b981]">
+                    <div class="text-[#10b981] text-4xl mb-4">🖼️</div>
+                    <h3 class="text-2xl font-semibold mb-3">Wall Decoration & Paneling</h3>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2 pl-4">
+                        <li>Stylish **Wallpaper** Installation</li>
+                        <li>**UV Marble Sheet** Paneling</li>
+                        <li>**Marble Piece** Work for Bathrooms and other areas</li>
+                        <li>Customized Wall Decor and Texture Painting</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3: Flooring and Turf -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-xl transition duration-300 hover:shadow-2xl border-t-4 border-[#f59e0b]">
+                    <div class="text-[#f59e0b] text-4xl mb-4">🌿</div>
+                    <h3 class="text-2xl font-semibold mb-3">Modern Flooring</h3>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2 pl-4">
+                        <li>High-Quality **Laminate Flooring**</li>
+                        <li>**Artificial Grass** for Balconies and Terraces</li>
+                        <li>Flooring Renovation and Upgrades</li>
+                        <li>Durable and Stylish Flooring Solutions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Products Available Section -->
+    <section id="products" class="py-16 md:py-24 bg-[#ffedc5]">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-extrabold text-center mb-4 text-[#1f2937]">Products Available</h2>
+            <p class="text-center text-gray-700 mb-12 max-w-3xl mx-auto">Rudra Decor has a vast collection of all essential and premium interior design-related products.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product Card 1 -->
+                <div class="bg-white p-5 rounded-lg shadow-lg hover:shadow-xl transition duration-300 text-center">
+                    <div class="text-4xl mb-3 text-red-500">🏠</div>
+                    <h4 class="font-bold text-xl mb-1">Home Decorating Products</h4>
+                    <p class="text-sm text-gray-500">Accessories, showpieces, and artwork for every room.</p>
+                </div>
+                <!-- Product Card 2 -->
+                <div class="bg-white p-5 rounded-lg shadow-lg hover:shadow-xl transition duration-300 text-center">
+                    <div class="text-4xl mb-3 text-green-500">🧱</div>
+                    <h4 class="font-bold text-xl mb-1">UV Marble Sheets</h4>
+                    <p class="text-sm text-gray-500">Gives walls a stunning marble-like look, with lower cost and easy installation.</p>
+                </div>
+                <!-- Product Card 3 -->
+                <div class="bg-white p-5 rounded-lg shadow-lg hover:shadow-xl transition duration-300 text-center">
+                    <div class="text-4xl mb-3 text-purple-500">📜</div>
+                    <h4 class="font-bold text-xl mb-1">Wallpaper and 3D Decor</h4>
+                    <p class="text-sm text-gray-500">Wallpapers in thousands of designs that will transform your space.</p>
+                </div>
+                <!-- Product Card 4 -->
+                <div class="bg-white p-5 rounded-lg shadow-lg hover:shadow-xl transition duration-300 text-center">
+                    <div class="text-4xl mb-3 text-blue-500">🎨</div>
+                    <h4 class="font-bold text-xl mb-1">Complete Interior Solutions</h4>
+                    <p class="text-sm text-gray-500">All interior products including modular kitchens, wardrobes, and customized furniture.</p>
+                </div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto px-6 text-center mt-12">
+                <h3 class="text-3xl md:text-4xl font-bold mb-4 text-[#3b82f6]">Special Offer!</h3>
+                <p class="text-xl mb-6">For the first 50 customers coming through Facebook or the website</p>
+                <div class="inline-block bg-[#f59e0b] text-white p-4 rounded-lg shadow-xl transform rotate-1">
+                    <p class="text-2xl font-extrabold">10% Discount on All Services!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section (Expanded to include False Ceiling & Wall designs) -->
+    <section id="gallery" class="py-16 md:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-extrabold text-center mb-4 text-[#1f2937]">Project Gallery / Premium Designs</h2>
+            <!-- Updated introductory text -->
+            <p class="text-center text-gray-500 mb-12 max-w-2xl mx-auto">Explore our diverse collection of False Ceiling, Wall Panel, and UV Marble Sheet designs.</p>
+            
+            <!-- Subheading: False Ceiling Designs -->
+            <h3 class="text-3xl font-bold text-gray-700 mt-12 mb-6 border-b-2 border-[#3b82f6] pb-2">Modern False Ceiling Designs (UBC, WPC, PVC)</h3>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                
+                <!-- NEW CEILING PLACEHOLDERS -->
+                
+                <!-- Ceiling 1: Simple Black/White (1000778871.jpg) -->
+                <div class="overflow-hidden rounded-xl shadow-lg group transition duration-300 hover:shadow-2xl hover:scale-[1.02]">
+                    <div class="h-48 bg-gray-300 flex items-center justify-center text-center text-gray-600 p-4">
+                        <span class="text-sm font-semibold">[Image: Minimalist Ceiling - 1000778871.jpg]</span>
+                    </div>
+                    <div class="p-3 bg-white">
+                        <h4 class="font-bold text-base">Minimalist POP & PVC Ceiling</h4>
+                        <p class="text-xs text-gray-500">Elegant white/black square design.</p>
+                    </div>
+                </div>
+
+                <!-- Ceiling 2: Dark/Yellow Light (1000778879.jpg) -->
+                <div class="overflow-hidden rounded-xl shadow-lg group transition duration-300 hover:shadow-2xl hover:scale-[1.02]">
+                    <div class="h-48 bg-gray-300 flex items-center justify-center text-center text-gray-600 p-4">
+                        <span class="text-sm font-semibold">[Image: Ambient Ceiling - 1000778879.jpg]</span>
+                    </div>
+                    <div class="p-3 bg-white">
+                        <h4 class="font-bold text-base">Dark L-Panel with Warm Lighting</h4>
+                        <p class="text-xs text-gray-500">Focus light accents for living area.</p>
+                    </div>
+                </div>
+
+                <!-- Ceiling 3: Flower Cutout (1000778883.jpg) -->
+                <div class="overflow-hidden rounded-xl shadow-lg group transition duration-300 hover:shadow-2xl hover:scale-[1.02]">
+                    <div class="h-48 bg-gray-300 flex items-center justify-center text-center text-gray-600 p-4">
+                        <span class="text-sm font-semibold">[Image: Floral Cutout Ceiling - 1000778883.jpg]</span>
+                    </div>
+                    <div class="p-3 bg-white">
+                        <h4 class="font-bold text-base">Designer Floral Centerpiece</h4>
+                        <p class="text-xs text-gray-500">Unique WPC/PVC pattern with LED spots.</p>
+                    </div>
+                </div>
+                
+                <!-- Ceiling 4: Intricate Yellow Pattern (1000778909.jpg) -->
+                <div class="overflow-hidden rounded-xl shadow-lg group transition duration-300 hover:shadow-2xl hover:scale-[1.02]">
+                    <div class="h-48 bg-gray-300 flex items-center justify-center text-center text-gray-600 p-4">
+                        <span class="text-sm font-semibold">[Image: Intricate Pattern Ceiling - 1000778909.jpg]</span>
+                    </div>
+                    <div class="p-3 bg-white">
+                        <h4 class="font-bold text-base">Laser Cut Center Panel</h4>
+                        <p class="text-xs text-gray-500">Modern living room or drawing room style.</p>
+                    </div>
+                </div>
+
+                <!-- Ceiling 5: Vertical Wall Lights (1000778903.jpg) -->
+                <div class="overflow-hidden rounded-xl shadow-lg group transition duration-300 hover:shadow-2xl hover:scale-[1.02]">
+                    <div class="h-48 bg-gray-300 flex items-center justify-center text-center text-gray-600 p-4">
+                        <span class="text-sm font-semibold">[Image: Linear Wall & Ceiling - 1000778903.jpg]</span>
+                    </div>
+                    <div class="p-3 bg-white">
+                        <h4 class="font-bold text-base">Vertical Strip Wall Paneling</h4>
+                        <p class="text-xs text-gray-500">Integrated wall and ceiling lighting.</p>
+                    </div>
+                </div>
+
+                <!-- Ceiling 6: Wooden Texture (1000778906.jpg) -->
+                <div class="overflow-hidden rounded-xl shadow-lg group transition duration-300 hover:shadow-2xl hover:scale-[1.02]">
+                    <div class="h-48 bg-gray-300 flex items-center justify-center text-center text-gray-600 p-4">
+                        <span class="text-sm font-semibold">[Image: Wood Pattern Ceiling - 1000778906.jpg]</span>
+                    </div>
+                    <div class="p-3 bg-white">
+                        <h4 class="font-bold text-base">Dual-Tone Wooden Panel Ceiling</h4>
+                        <p class="text-xs text-gray-500">Perfect for bedrooms or halls.</p>
+                    </div>
+                </div>
+                
+                <!-- Ceiling 7: Simple Square (1000778900.jpg) -->
+                <div class="overflow-hidden rounded-xl shadow-lg group transition duration-300 hover:shadow-2xl hover:scale-[1.02]">
+                    <div class="h-48 bg-gray-300 flex items-center justify-center text-center text-gray-600 p-4">
+                        <span class="text-sm font-semibold">[Image: Geometric Ceiling - 1000778900.jpg]</span>
+                    </div>
+                    <div class="p-3 bg-white">
+                        <h4 class="font-bold text-base">Minimalist Geometric Design</h4>
+                        <p class="text-xs text-gray-500">Simple, elegant, and modern light work.</p>
+                    </div>
+                </div>
+
+                <!-- Ceiling 8: Bedroom Integrated (1000778897.jpg) -->
+                <div class="overflow-hidden rounded-xl shadow-lg group transition duration-300 hover:shadow-2xl hover:scale-[1.02]">
+                    <div class="h-48 bg-gray-300 flex items-center justify-center text-center text-gray-600 p-4">
+                        <span class="text-sm font-semibold">[Image: Luxurious Bedroom - 1000778897.jpg]</span>
+                    </div>
+                    <div class="p-3 bg-white">
+                        <h4 class="font-bold text-base">Luxurious Master Bedroom Ceiling</h4>
+                        <p class="text-xs text-gray-500">Integrated wall and ceiling design.</p>
+                    </div>
+                </div>
+
+                <!-- Ceiling 9: Blue Accents (1000778873.jpg) -->
+                <div class="overflow-hidden rounded-xl shadow-lg group transition duration-300 hover:shadow-2xl hover:scale-[1.02]">
+                    <div class="h-48 bg-gray-300 flex items-center justify-center text-center text-gray-600 p-4">
+                        <span class="text-sm font-semibold">[Image: Black & Yellow Ceiling - 1000778873.jpg]</span>
+                    </div>
+                    <div class="p-3 bg-white">
+                        <h4 class="font-bold text-base">Modern Black Strip Ceiling</h4>
+                        <p class="text-xs text-gray-500">Dramatic lighting with bright accents.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Subheading: UV Marble and Wallpaper Designs (Existing + New) -->
+            <h3 class="text-3xl font-bold text-gray-700 mt-12 mb-6 border-b-2 border-[#3b82f6] pb-2">UV Marble Sheet & 3D Wallpaper Designs</h3>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+
+                <!-- Placeholder 1: Yogi/Spiritual (1000736774.jpg) -->
+                <div class="overflow-hidden rounded-xl shadow-lg group hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="h-64 bg-gray-300 flex items-center justify-center text-center text-gray-600 p-4">
+                        <span class="text-sm font-semibold">
+                            [Image: Blue Buddha/Waterfall - 1000736774.jpg]
+                            <br>
+                            Spiritual 3D Panel Design
+                        </span>
+                    </div>
+                    <div class="p-4 bg-white">
+                        <h4 class="font-bold text-lg">Zen Marble Art</h4>
+                        <p class="text-sm text-gray-500">Ideal for living rooms or meditation spaces.</p>
+                    </div>
+                </div>
+
+                <!-- Placeholder 2: Floral/Lotus (1000736789.jpg) -->
+                <div class="overflow-hidden rounded-xl shadow-lg group hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="h-64 bg-gray-300 flex items-center justify-center text-center text-gray-600 p-4">
+                        <span class="text-sm font-semibold">
+                            [Image: Pink Lotus Flowers - 1000736789.jpg]
+                            <br>
+                            Elegant 3D Floral Relief
+                        </span>
+                    </div>
+                    <div class="p-4 bg-white">
+                        <h4 class="font-bold text-lg">Pink Lotus Wallpaper</h4>
+                        <p class="text-sm text-gray-500">Perfect for bedrooms or feature walls.</p>
+                    </div>
+                </div>
+
+                <!-- Placeholder 3: Nature/Luxury (1000736760.jpg) -->
+                <div class="overflow-hidden rounded-xl shadow-lg group hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="h-64 bg-gray-300 flex items-center justify-center text-center text-gray-600 p-4">
+                        <span class="text-sm font-semibold">
+                            [Image: Gold Waterfall/Cherry Blossoms - 1000736760.jpg]
+                            <br>
+                            Luxury Marble Sheet Design
+                        </span>
+                    </div>
+                    <div class="p-4 bg-white">
+                        <h4 class="font-bold text-lg">Golden River Panel</h4>
+                        <p class=
